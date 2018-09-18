@@ -3,22 +3,37 @@
 ## Fælles forventinger
 Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter somen succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko fordig selv, for gruppen og for projektet.
 
-|Sucess  |  Mathias |   |   |   |   |
+|Sucess  |  Mathias | Jonas  |   |   |   |
 |---|---|---|---|---|---|
-| Personligt  | -At lærer noget som bliverrelevant længere hen i livet -At blive god til noget som jegpersonligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  |   |   |   |   |
-| Gruppen  | At gruppen klikker socialt.-Man kan spørge om hjælp, og såfå det.-At projektet vægter mest  |   |   |   |   |
-| Projekt  | At bestå! :)-Aflevere noget som er godt  |   |   |   |   |
+| Personligt  | -At lærer noget som bliverrelevant længere hen i livet -At blive god til noget som jegpersonligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  | At få opbygget viden inden for problemorienteret projektarbejde og generel programmering  |   |   |   |
+| Gruppen  | At gruppen klikker socialt.-Man kan spørge om hjælp, og såfå det.-At projektet vægter mest  |  At få udarbejdet et godt stykke arbejde i fællesskab |   |   |   |
+| Projekt  | At bestå! :)-Aflevere noget som er godt  | Et velfungerende program vi kan være tilfredse med  |   |   |   |
 |  --- | ---  | ---  | ---  | ---  | ---  |
 | Fiasko  |   |   |   |   |   |
-| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |   |   |   |   |
-|  Gruppe | Hvis gruppen bliver alt for social,altså at der ikke længere er fokuspå projektet.  |   |   |   |   |
-| Projekt  | At vi ikke består  |   |   |   |   |
+| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |  Hvis jeg ikke forstår hvad vi arbejder med |   |   |   |
+|  Gruppe | Hvis gruppen bliver alt for social,altså at der ikke længere er fokuspå projektet.  | Hvis vi ikke får lavet noget og ender med at aflevere noget ubruligt  |   |   |   |
+| Projekt  | At vi ikke består  |  At få skabt noget ufuldstændigt som ikke fungerer |   |   |   |
 |   |   |   |   |   |   |
 
 ## Fælles ambitionsniveau
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads tilforskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til atskabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
+| Ambition  |   |   |   |   |   |
+|Karakter---|---|-God--|---|---|---|
+|Andet   |   |  At få en god forståelse for programmering og abrjedet som helhed |   |   |   |
+|Tidsforbrug   |   | 5-15 timer  |   |   |   |
+| Tidsforbrug  |   | 20 timer  |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
 
 ## Happy Day
 Forestil dig en lykkelig dag i projektarbejdet. Hvordan kan en god dag se ud for dig?
 ###  Mathias
 Vi har aftalt i projektgruppen at vi møder klokken 9 om tirsdagen og fredagen, så en god dag vil væreat stå tidligt op så jeg er frisk til når projektarbejdet begynder. Da jeg har en 45 minutters kørsel tilog fra SDU vil det være dejligt at kører uden trafik, så det ikke tager så lang tid.Når vi så møder på SDU i gruppe lokale Ø28-508-2B kl 9 om morgenen, så skal der laves en hurtigstatus på hvor langt folk er nået med det de skulle lave derhjemme. Derefter arbejder vi videre tilden aftalte tid hvorefter der føres logbog og vi kan tage hjem.
+
+Jonas
+[Hver tirsdag og fredag mødes vi kl 0900 for at arbejde om projektet. Jeg sover gerne til kl 7 og spiser morgenmad og cykler 0830 til SDU. Der er ikke andre cyklister og jeg rammer kun grønne trafiklys. 
+Kl 0900 præcis er vi i gang med projektarbejdet og alt kører som smurt. Vi får World of Zuul udleveret før tid så vi kan komme i gang med at lave noget og det hele kører som smurt. Vi gør meget ud af at diskutere arbejdet og komme frem til en fælles løsning alle kan være enige om. Sidst på dagen skriver vi gruppelogbog. ]
