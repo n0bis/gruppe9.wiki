@@ -17,6 +17,6 @@ Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned,
 
 
 ## Happy Day
-***
+
 ###  Mathias
 Vi har aftalt i projektgruppen at vi møder klokken 9 om tirsdagen og fredagen, så en god dag vil væreat stå tidligt op så jeg er frisk til når projektarbejdet begynder. Da jeg har en 45 minutters kørsel tilog fra SDU vil det være dejligt at kører uden trafik, så det ikke tager så lang tid.Når vi så møder på SDU i gruppe lokale Ø28-508-2B kl 9 om morgenen, så skal der laves en hurtigstatus på hvor langt folk er nået med det de skulle lave derhjemme. Derefter arbejder vi videre tilden aftalte tid hvorefter der føres logbog og vi kan tage hjem.
