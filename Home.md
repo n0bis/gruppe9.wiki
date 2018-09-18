@@ -1,5 +1,8 @@
 # Tirsdag
 
+## Fælles forventinger
+Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter somen succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko fordig selv, for gruppen og for projektet.
+
 |Sucess  |  Mathias |   |   |   |   |
 |---|---|---|---|---|---|
 | Personligt  | -At lærer noget som bliverrelevant længere hen i livet -At blive god til noget som jegpersonligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  |   |   |   |   |
