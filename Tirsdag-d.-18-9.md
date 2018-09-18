@@ -20,10 +20,10 @@ Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omve
 
 | Ambition  |   | Jonas  |   |   |   |
 |---|---|---|---|---|---|
-| Karakter  |   |   |   |   |   |
-| Andet  |   |   |   |   |   |
-| Tidsforbrug normal  |   |   |   |   |   |
-| Tidsforbrug projekt  |   |   |   |   |   |
+| Karakter  |   | God  |   |   |   |
+| Andet  |   |  At få en god forståelse for programmering som helhed |   |   |   |
+| Tidsforbrug normal  |   | 5-15 timer  |   |   |   |
+| Tidsforbrug projekt  |   | 20  |   |   |   |
 
 ## Happy Day
 Forestil dig en lykkelig dag i projektarbejdet. Hvordan kan en god dag se ud for dig?
