@@ -1,5 +1,7 @@
 # Tirsdag
 
+I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skulle flyttes over i en anden gruppe. Gruppe9 vil derfor mødes med sørgebind og mindes tabet.
+
 ## Fælles forventinger
 Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter somen succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko fordig selv, for gruppen og for projektet.
 
