@@ -17,15 +17,11 @@ Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned,
 
 ## Fælles ambitionsniveau
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads tilforskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til atskabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
-| Ambition  |   |   |   |   |   |
-|Karakter---|---|-God--|---|---|---|
-|Andet   |   |  At få en god forståelse for programmering og abrjedet som helhed |   |   |   |
-|Tidsforbrug   |   | 5-15 timer  |   |   |   |
-| Tidsforbrug  |   | 20 timer  |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+| Ambition  |   | Jonas  |   |   |   |
+|---|---|---|---|---|---|
+| Karakter  |   |   |   |   |   |
+| Andet  |   |   |   |   |   |
+| Tidsforbrug  |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
 
