@@ -2,6 +2,16 @@
 
 I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skulle flyttes over i en anden gruppe. Gruppe9 vil derfor mødes med sørgebind og mindes tabet fredag. Derudover vil Gruppe9 forsat holde kontakten med det tabte gruppe medlem, han er stadigvæk en del af fællesskabet og fredagsbaren.
 
+| Hvem  | denne gang  | næste gang  | Forhindringer  |
+|---|---|---|---|
+| Fælles  |   | * Uddybelse af storypoints *Skrive vores inputs i wiki | bedre mødeindkaldelse  |
+| Mathias  |   | Gantt kort i excel  |   |
+| Mikkel  |   |   |   |
+| Morten  |   | Fin skrive kontrakten  |   |
+|  Mads |   | lægge belbin cirkel op  |   |
+| Nida  |   |   |   |
+
+
 ## Fælles forventinger
 Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter somen succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko fordig selv, for gruppen og for projektet.
 
