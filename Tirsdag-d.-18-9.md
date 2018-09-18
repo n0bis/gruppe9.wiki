@@ -1,4 +1,4 @@
-# Tirsdag
+# Tirsdag d. 18/09
 
 I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skulle flyttes over i en anden gruppe. Gruppe9 vil derfor mødes med sørgebind og mindes tabet fredag. Derudover vil Gruppe9 forsat holde kontakten med det tabte gruppe medlem, han er stadigvæk en del af fællesskabet og fredagsbaren.
 
