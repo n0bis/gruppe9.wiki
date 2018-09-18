@@ -6,7 +6,6 @@ Kort beskrivelse:
 |---|---|---|---|
 | Fælles  |   |   |   |
 | Mathias  |   |   |   |
-| Jonas  |   |   |   |
 | Mikkel  |   |   |   |
 | Morten  |   |   |   |
 |  Mads |   |   |   |
