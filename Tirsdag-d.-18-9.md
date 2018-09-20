@@ -50,4 +50,4 @@ Kl 0900 præcis er vi i gang med projektarbejdet og alt kører som smurt. Vi få
 En happyday er, at vi alle mødes til aftalte tidspunkt med godt humør. Gerne veludhvilede og motiverede for, at have det sjovt med, og få en masse ud af, projektarbejdet og selve processen. At vi får gennemgået punkterne til dagen, at aftalte opgaver er blevet lavet. Det er især happyday hvis alle får bidraget, vi når en masse produktivt, men samtidig også har det sjovt med hinanden undervejs! Og at vi får planlagt opgaver til næste gang, så den kan blive lige så happy!
 
 ## Mads
-
+En happyday er, at vi både har det sjovt sammen i projektgruppen, men der bliver også arbejdet koncentreret på produktet 👍 🥇 💯  
