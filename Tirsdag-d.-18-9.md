@@ -4,7 +4,7 @@ I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skull
 
 | Hvem  | Denne gang  | Næste gang  | Forhindringer  |
 |---|---|---|---|
-| Fælles  |   | 1. Uddybelse af storypoints 2. Skrive vores inputs i wiki | bedre mødeindkaldelse  |
+| Fælles  |   | *  Uddybelse af storypoints * Skrive vores inputs i wiki | bedre mødeindkaldelse  |
 | Mathias  |   | Gantt kort i excel  |   |
 | Mikkel  |   |   |   |
 | Morten  |   | Fin skrive kontrakten  |   |
