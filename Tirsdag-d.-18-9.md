@@ -54,3 +54,4 @@ En happyday er, at vi både har det sjovt sammen i projektgruppen, men der blive
 
 
 ## Belbin team roller
+![Belbin roles](https://raw.githubusercontent.com/n0bis/gruppe9/master/wiki-img/belbincircle.png?token=AYtaW3envvw-19LuB-8DkPGExoqzaECRks5brPtHwA%3D%3D)
