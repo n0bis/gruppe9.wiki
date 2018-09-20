@@ -51,3 +51,6 @@ En happyday er, at vi alle mødes til aftalte tidspunkt med godt humør. Gerne v
 
 ## Mads
 En happyday er, at vi både har det sjovt sammen i projektgruppen, men der bliver også arbejdet koncentreret på produktet 👍 🥇 💯  
+
+
+## Belbin team roller
