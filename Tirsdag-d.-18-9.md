@@ -32,8 +32,8 @@ Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omve
 
 | Ambition  | Mathias  | Jonas  | Mikkel | Mads  |   |
 |---|---|---|---|---|---|
-| Karakter  |   | God  | 7+ | Høj 🥇  |   |
-| Andet  |   |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  |   |
+| Karakter  | Bestået karakter  | God  | 7+ | Høj 🥇  |   |
+| Andet  | At blive bedre til både programmering, men også hvad det vil sige at bygge et program også bedre forståelse om emnet Software Engineering  |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  |   |
 | Tidsforbrug normal  |   | 5-15 timer  | 5-15  | 💯  |   |
 | Tidsforbrug projekt  |   | 20  | 20 | MAX  |   |
 
