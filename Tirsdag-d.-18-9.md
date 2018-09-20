@@ -6,7 +6,7 @@ I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skull
 |---|---|---|---|
 | Fælles  |  Arbejdet med belbin rollerne | *  Uddybelse af storypoints * Skrive vores inputs i wiki | bedre mødeindkaldelse  |
 | Mathias  |   | Gantt kort i excel  |   |
-| Mikkel  |   |   |   |
+| Mikkel  |   | KAGE 🥇  |   |
 | Morten  |   | Fin skrive kontrakten  |   |
 |  Mads |   | lægge belbin cirkel op  |   |
 | Nida  |   |   |   |
