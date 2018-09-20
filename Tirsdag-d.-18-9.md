@@ -15,27 +15,27 @@ I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skull
 ## Fælles forventinger
 Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter somen succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko fordig selv, for gruppen og for projektet.
 
-|Sucess  |  Mathias | Jonas  |   |   |   |
+|Sucess  |  Mathias | Jonas  | Mikkel |   |   |
 |---|---|---|---|---|---|
-| Personligt  | -At lærer noget som bliverrelevant længere hen i livet -At blive god til noget som jegpersonligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  | At få opbygget viden inden for problemorienteret projektarbejde og generel programmering  |   |   |   |
-| Gruppen  | At gruppen klikker socialt.-Man kan spørge om hjælp, og såfå det.-At projektet vægter mest  |  At få udarbejdet et godt stykke arbejde i fællesskab |   |   |   |
-| Projekt  | At bestå! :)-Aflevere noget som er godt  | Et velfungerende program vi kan være tilfredse med  |   |   |   |
+| Personligt  | -At lærer noget som bliver relevant længere hen i livet -At blive god til noget som jegpersonligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  | At få opbygget viden inden for problemorienteret projektarbejde og generel programmering  | At opnå en større viden om programmering, problemorienteret arbejdsmetode og at kunne bidrage til god gruppedynamik   |   |   |
+| Gruppen  | At gruppen klikker socialt.-Man kan spørge om hjælp, og såfå det.-At projektet vægter mest  |  At få udarbejdet et godt stykke arbejde i fællesskab | At vi har det sjovt med det vi laver, og at alle får mest muligt ud af projektet |   |   |
+| Projekt  | At bestå! :)-Aflevere noget som er godt  | Et velfungerende program vi kan være tilfredse med  | Et godt godt produkt |   |   |
 |  --- | ---  | ---  | ---  | ---  | ---  |
 | Fiasko  |   |   |   |   |   |
-| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |  Hvis jeg ikke forstår hvad vi arbejder med |   |   |   |
-|  Gruppe | Hvis gruppen bliver alt for social,altså at der ikke længere er fokuspå projektet.  | Hvis vi ikke får lavet noget og ender med at aflevere noget ubruligt  |   |   |   |
-| Projekt  | At vi ikke består  |  At få skabt noget ufuldstændigt som ikke fungerer |   |   |   |
+| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |  Hvis jeg ikke forstår hvad vi arbejder med | Ikke at få fuld forståelse for det vi laver |   |   |
+|  Gruppe | Hvis gruppen bliver alt for social,altså at der ikke længere er fokuspå projektet.  | Hvis vi ikke får lavet noget og ender med at aflevere noget ubruligt  |  Hvis produktet bliver forhastet eller ikke godt nok, pga. f.eks. manglende tidsinvestering  |   |   |
+| Projekt  | At vi ikke består  |  At få skabt noget ufuldstændigt som ikke fungerer | Et produkt vi ikke kan stå inde for |   |   |
 |   |   |   |   |   |   |
 
 ## Fælles ambitionsniveau
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads tilforskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til atskabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
 
-| Ambition  |   | Jonas  |   |   |   |
+| Ambition  |   | Jonas  | Mikkel |   |   |
 |---|---|---|---|---|---|
-| Karakter  |   | God  |   |   |   |
-| Andet  |   |  At få en god forståelse for programmering som helhed |   |   |   |
-| Tidsforbrug normal  |   | 5-15 timer  |   |   |   |
-| Tidsforbrug projekt  |   | 20  |   |   |   |
+| Karakter  |   | God  | 7+ |   |   |
+| Andet  |   |  At få en god forståelse for programmering som helhed | Forståelse for programmering  |   |   |
+| Tidsforbrug normal  |   | 5-15 timer  | 5-15  |   |   |
+| Tidsforbrug projekt  |   | 20  | 20 |   |   |
 
 ## Happy Day
 Forestil dig en lykkelig dag i projektarbejdet. Hvordan kan en god dag se ud for dig?
@@ -45,3 +45,6 @@ Vi har aftalt i projektgruppen at vi møder klokken 9 om tirsdagen og fredagen, 
 Jonas
 [Hver tirsdag og fredag mødes vi kl 0900 for at arbejde om projektet. Jeg sover gerne til kl 7 og spiser morgenmad og cykler 0830 til SDU. Der er ikke andre cyklister og jeg rammer kun grønne trafiklys. 
 Kl 0900 præcis er vi i gang med projektarbejdet og alt kører som smurt. Vi får World of Zuul udleveret før tid så vi kan komme i gang med at lave noget og det hele kører som smurt. Vi gør meget ud af at diskutere arbejdet og komme frem til en fælles løsning alle kan være enige om. Sidst på dagen skriver vi gruppelogbog. ]
+
+## Mikkel
+En happyday er, at vi alle mødes til aftalte tidspunkt med godt humør. Gerne veludhvilede og motiverede for, at have det sjovt med, og få en masse ud af, projektarbejdet og selve processen. At vi får gennemgået punkterne til dagen, at aftalte opgaver er blevet lavet. Det er især happyday hvis alle får bidraget, vi når en masse produktivt, men samtidig også har det sjovt med hinanden undervejs!
