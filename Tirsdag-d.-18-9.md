@@ -31,10 +31,10 @@ Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omve
 
 | Ambition  | Mathias  | Jonas  | Mikkel | Mads  |   |
 |---|---|---|---|---|---|
-| Karakter  | Bestået karakter  | God  | 7+ | Høj 🥇  |   |
-| Andet  | At blive bedre til både programmering, men også hvad det vil sige at bygge et program også bedre forståelse om emnet Software Engineering  |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  |   |
-| Tidsforbrug normal  |  Alt efter hvor travlt vi har i projektgrupperne og møde til alle timer, for at få mest ud af studiet | 5-15 timer  | 5-15  | 💯  |   |
-| Tidsforbrug projekt  | Møde til alle teammøder  | 20  | 20 | MAX  |   |
+| Karakter  | Bestået karakter  | God  | 7+ | Høj 🥇  |   |   |
+| Andet  | At blive bedre til både programmering, men også hvad det vil sige at bygge et program også bedre forståelse om emnet Software Engineering  |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  |   |   |
+| Tidsforbrug normal  |  Alt efter hvor travlt vi har i projektgrupperne og møde til alle timer, for at få mest ud af studiet | 5-15 timer  | 5-15  | 💯  |   |   |
+| Tidsforbrug projekt  | Møde til alle teammøder  | 20  | 20 | MAX  |   |   |
 
 ## Happy Day
 Forestil dig en lykkelig dag i projektarbejdet. Hvordan kan en god dag se ud for dig?
