@@ -29,7 +29,7 @@ Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned,
 ## Fælles ambitionsniveau
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads til forskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til at skabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
 
-| Ambition  | Mathias  | Jonas  | Mikkel | Mads  | Nida  |   |
+| Ambition  | Mathias  | Jonas  | Mikkel | Mads  | Nida  | Morten  |
 |---|---|---|---|---|---|---|
 | Karakter  | Bestået karakter  | God  | 7+ | Høj 🥇  | Høj karakter  | Bestået karakter  |
 | Andet  | At blive bedre til både programmering, men også hvad det vil sige at bygge et program også bedre forståelse om emnet Software Engineering  |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  | At blive god til programmering og lære de forskelligemetoder/teknikker man benytter  | At blive god til programmering af spil og forstået for ets komponenter. Aftales på teammøder og individuelt  |
