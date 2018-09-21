@@ -30,7 +30,7 @@ Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned,
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads til forskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til at skabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
 
 | Ambition  | Mathias  | Jonas  | Mikkel | Mads  | Nida  |   |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | Karakter  | Bestået karakter  | God  | 7+ | Høj 🥇  | Høj karakter  |   |
 | Andet  | At blive bedre til både programmering, men også hvad det vil sige at bygge et program også bedre forståelse om emnet Software Engineering  |  At få en god forståelse for programmering som helhed | Forståelse for programmering  | Bedre teamplayer og teamleder  | At blive god til programmering og lære de forskelligemetoder/teknikker man benytter  |   |
 | Tidsforbrug normal  |  Alt efter hvor travlt vi har i projektgrupperne og møde til alle timer, for at få mest ud af studiet | 5-15 timer  | 5-15  | 💯  | Så meget som det kræver  |   |
@@ -52,7 +52,7 @@ En happyday er, at vi alle mødes til aftalte tidspunkt med godt humør. Gerne v
 En happyday er, at vi både har det sjovt sammen i projektgruppen, men der bliver også arbejdet koncentreret på produktet 👍 🥇 💯  
 
 ## Nida
-Vi har aftalt møde klokken 9:00, men da jeg er på skolen klokken 8:40 kommer jeg ind i lokalet og mødesmed de gruppemedlemmer som også er tidligt på den. Vi snakker om alt muligt som ikke omhandlerprojektet indtil klokken er 9:00 og alle er dukket op. Yuubiii!!
+Vi har aftalt møde klokken 9:00, men da jeg er på skolen klokken 8:40 kommer jeg ind i lokalet og mødes med de gruppe medlemmer som også er tidligt på den. Vi snakker om alt muligt som ikke omhandler projektet indtil klokken er 9:00 og alle er dukket op. Yuubiii!!
 
 ## Belbin team roller
 ![Belbin team roles](https://github.com/n0bis/gruppe9/blob/master/wiki-img/belbincircle.png?raw=true)
