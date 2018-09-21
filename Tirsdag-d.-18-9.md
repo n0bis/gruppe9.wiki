@@ -15,17 +15,16 @@ I dag er en trist dag, da vi skulle skille os af med et gruppe medlem, som skull
 ## Fælles forventinger
 Hvad gør projektarbejdet til en succes? Hvad gør det til en fiasko? Skriv ned, hvad du opfatter som en succes for dig selv, for gruppen og for projektet og tilsvarende, hvad du opfatter som en fiasko for dig selv, for gruppen og for projektet.
 
-| Success |  Mathias | Jonas  | Mikkel | Mads  |   |
-|---|---|---|---|---|---|
-| Personligt  | -At lærer noget som bliver relevant længere hen i livet -At blive god til noget som jeg personligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  | At få opbygget viden inden for problemorienteret projektarbejde og generel programmering  | At opnå en større viden om programmering, problemorienteret arbejdsmetode og at kunne bidrage til god gruppedynamik   | Et spilbart produkt, større viden om Java, at få skabt et godt socialt netværk  |   |
+| Success |  Mathias | Jonas  | Mikkel | Mads  |   | |
+|---|---|---|---|---|---|---|
+| Personligt  | -At lærer noget som bliver relevant længere hen i livet -At blive god til noget som jeg personligt brænder for -At udvikle personligekompetencer, ikke bare fagligt  | At få opbygget viden inden for problemorienteret projektarbejde og generel programmering  | At opnå en større viden om programmering, problemorienteret arbejdsmetode og at kunne bidrage til god gruppedynamik   | Et spilbart produkt, større viden om Java, at få skabt et godt socialt netværk  |   |   |
 | Gruppen  | At gruppen klikker socialt.-Man kan spørge om hjælp, og så få det.-At projektet vægter mest  |  At få udarbejdet et godt stykke arbejde i fællesskab | At vi har det sjovt med det vi laver, og at alle får mest muligt ud af projektet | At folk får kode forståelse, vi får noget godt socialt og vi får et godt produkt, som alle er glade for  |   |
-| Projekt  | At bestå! :)-Aflevere noget som er godt  | Et velfungerende program vi kan være tilfredse med  | Et godt godt produkt | God kode samt dokumentation  |   |
-|  --- | ---  | ---  | ---  | ---  | ---  |
-| Fiasko  |   |   |   |   |   |
-| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |  Hvis jeg ikke forstår hvad vi arbejder med | Ikke at få fuld forståelse for det vi laver | dårligt produkt, dårligt netværk, hvis tiden løber fra os  |   |
-|  Gruppe | Hvis gruppen bliver alt for social, altså at der ikke længere er fokus på projektet.  | Hvis vi ikke får lavet noget og ender med at aflevere noget ubrugeligt  |  Hvis produktet bliver forhastet eller ikke godt nok, pga. f.eks. manglende tidsinvestering  | At arbejdsfordelingen ikke er god nok  |   |
-| Projekt  | At vi ikke består  |  At få skabt noget ufuldstændigt som ikke fungerer | Et produkt vi ikke kan stå inde for | Et haltende produkt  |   |
-|   |   |   |   |   |   |
+| Projekt  | At bestå! :)-Aflevere noget som er godt  | Et velfungerende program vi kan være tilfredse med  | Et godt godt produkt | God kode samt dokumentation  |   |   |
+|  --- | ---  | ---  | ---  | ---  | ---  | --- |
+| Fiasko  |   |   |   |   |   |   |
+| Personligt  | Ikke får allokeret tid til at laveopgaver og projekt  |  Hvis jeg ikke forstår hvad vi arbejder med | Ikke at få fuld forståelse for det vi laver | dårligt produkt, dårligt netværk, hvis tiden løber fra os  |   |   |
+|  Gruppe | Hvis gruppen bliver alt for social, altså at der ikke længere er fokus på projektet.  | Hvis vi ikke får lavet noget og ender med at aflevere noget ubrugeligt  |  Hvis produktet bliver forhastet eller ikke godt nok, pga. f.eks. manglende tidsinvestering  | At arbejdsfordelingen ikke er god nok  |   |   |
+| Projekt  | At vi ikke består  |  At få skabt noget ufuldstændigt som ikke fungerer | Et produkt vi ikke kan stå inde for | Et haltende produkt  |   |   |
 
 ## Fælles ambitionsniveau
 Vidt forskellige ambitioner kan give anledning til konflikter, men der skal omvendt være plads til forskellighed. Det er vigtigt, at der er en aktiv proces i gruppen og en vilje hos den enkelte til at skabe et fælles ambitionsniveau, men også at der er udtrykkelig respekt for forskellighed.
