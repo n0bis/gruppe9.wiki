@@ -59,3 +59,9 @@ Vi møder hinanden kl 1000 fredag formiddag, og får arbejdet færdig før tid. 
 
 ## Belbin team roller
 ![Belbin team roles](https://github.com/n0bis/gruppe9/blob/master/wiki-img/belbincircle.png?raw=true)
+
+## Styrker
+Vores styrker består i at vi nu forstår hinandens roller, og kan derfor forstå personens reaktion på et problem eller kende deres stærke sider, så bliver det bedre at fordele arbejds ansvarsområde. Derudover har vi også fundet vores svagheder og vi ved nu hvor vi kan lægge noget fokus for at få lukket de “huller” vi eventuelt må have.
+
+## Svagheder
+Da vi ikke har en opstarter, skal vi sørge for at presse os selv til at yde mest muligt og udfordre os selv så vi opnår vores fulde potentiale. Samtidig skal vi være opmærksomme på, at finde veje udenom de udfordringer vi støder på, da det ofte er her Opstarteren er en stor hjælp. Derudover mangler vi også en afslutter, kan vi risikere at ende med at lave fejl, glemme at få ting gjort og være vedholdende i hårde situationer, da det er det afslutteren er god til at holde styr på og bidrage med. Tilsidst men ikke mindst kan der også være en svaghed i de roller som kun har 1 aktør, hvor de potentielt kan blive presset.
