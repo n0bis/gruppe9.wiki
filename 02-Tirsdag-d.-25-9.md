@@ -10,3 +10,5 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
 | Morten  |   | Samarbejdsaftale punktform  |   |
 |  Mads |   | Vision/beskrivelse af spil |  |
 | Nida  |   | Referat |   |
+
+![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/neednicehave.jpg?raw=true)
