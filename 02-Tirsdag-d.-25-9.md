@@ -8,5 +8,5 @@ Kort beskrivelse:
 | Mathias  |   | Storyline udkast |   |
 | Mikkel  |   | Alternativ problemformulering  |   |
 | Morten  |   | Samarbejdsaftale punktform  |   |
-|  Mads |   |   | Vision/beskrivelse af spil  |
+|  Mads |   | Vision/beskrivelse af spil |  |
 | Nida  |   | Referat |   |
