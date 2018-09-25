@@ -4,7 +4,7 @@ Kort beskrivelse:
 
 | Hvem  | Denne gang  | næste gang  | Forhindringer  |
 |---|---|---|---|
-| Fælles  |   | Input til projektforslag |   |
+| Fælles  | Godkendt samarbejdsaftale og vejlederaftale. Planlagt spil funktioner. Udkast til projektforslag og problemformulering.  | Input til projektforslag |   |
 | Mathias  |   | Storyline udkast |   |
 | Mikkel  |   | Alternativ problemformulering  |   |
 | Morten  |   | Samarbejdsaftale punktform  |   |
