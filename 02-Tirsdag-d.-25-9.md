@@ -12,3 +12,41 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
 | Nida  |   | Referat |   |
 
 ![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/neednicehave.jpg?raw=true)
+
+### Need to have:
+    - Figur/karakter:
+        ○ inventory
+        ○ SDU maps
+        ○ Boost af fart - (kunne være gennem en kaffemaskine)
+        ○ Hitbox
+        ○ To do list - Tingene bliver overstreget når man har gennemført de forskellige opgaver på listen.
+    - World map:
+        ○ Hitboxes
+        ○ Fredagsbar
+        ○ studievejlederen (hente map)
+    - Tid:
+        ○ 20 minutter
+        ○ Tidsviser (ur)
+    - Items:
+        ○ SDU kort
+        ○ Studiebøger
+        ○ Laserpointer
+        ○ Mønter - Til kaffemaskinen.
+    - Quest:
+        ○ Find en IT-supporter
+        ○ Find alternativ rute pga. blokering (for mange mennesker).
+        ○ Find et toilet
+        ○ Find et safety point.
+    - Start:
+        ○ Et velkomst brev
+    
+### Nice to have:
+    - At man for tidsintervaller løbende
+    - Kaffemaskine
+    - SDU maps
+    - Levels - Hard - Normal - Easy
+    - Point and click
+    - Lyd
+    - Figur creation/oprettelse af figur(navn).
+    - Snorlax
+    - Pokeball
