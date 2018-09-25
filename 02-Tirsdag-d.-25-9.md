@@ -41,7 +41,7 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
         ○ Et velkomst brev
     
 ### Nice to have:
-    - At man for tidsintervaller løbende
+    - At man får tidsintervaller løbende
     - Kaffemaskine
     - SDU maps
     - Levels - Hard - Normal - Easy
