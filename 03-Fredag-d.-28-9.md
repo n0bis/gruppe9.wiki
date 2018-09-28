@@ -14,3 +14,24 @@ Kort beskrivelse:
 ## Spil beskrivelse
 Du er blevet optaget på SDU, Danmarks tredje største universitet. Du er blevet bedt om at skulle møde op i rum U1, men hvordan skal du finde derhen, når det eneste du kender til SDU er den berømte kobbertrappe. Du vil blive udfordret i hvordan du skal sno dig igennem gangene, finde alternative ruter, og hvordan man tilslutter til wifi’et, mm. Kan du klare mosten og nå fredags baren.
 
+## Problemformuleringer
+Vi skal udvikle et spil der opfylder et sæt krav
+Kan vi udvikle et spil der opfylder disse krav?
+Kan vi udvikle et spil der opfylder et sæt krav vha. Java programmering?
+
+Vi skal udvikle et spil der opfylder et sæt krav
+Kan vi udvikle et spil der opfylder et sæt krav?
+Kan vi udvikle et spil der opfylder et sæt krav vha. Java programmering?
+
+Vi skal udvikle world of zuul
+Kan vi udvikle et moderniseret world of zuul 
+Kan vi udvikle moderniseret world of zuul vha Java programmering
+
+Vi skal udvikle World of Zuul og opfylde en række krav
+Kan vi modernisere World of Zuul og implementere kravene
+Kan vi modernisere World of Zuul og implementere kravene vha. Java
+
+And the 🥇 is
+Vi skal udvikle World of Zuul og opfylde en række krav
+Kan vi modernisere World of Zuul og implementere kravene
+Kan vi modernisere World of Zuul og implementere kravene vha. Java
