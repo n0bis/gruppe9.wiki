@@ -53,3 +53,6 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
 
 ## Mødereferat
 [Referat](https://github.com/n0bis/gruppe9/blob/master/minutes/Tirsdag2509.pdf)
+
+![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/received_258379458351889.jpeg)
+![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/received_292954984863459.jpeg)
