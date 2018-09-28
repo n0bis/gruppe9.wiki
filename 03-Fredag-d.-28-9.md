@@ -31,6 +31,10 @@ Vi skal udvikle World of Zuul og opfylde en række krav<br/>
 Kan vi modernisere World of Zuul og implementere kravene<br/>
 Kan vi modernisere World of Zuul og implementere kravene vha. Java
 
+Svært at finde rundt på SDU<br/>
+Kan vi gøre det nemmere at finde rundt på SDU?<br/>
+Kan vi gøre det nemmere at finde rundt på SDU vha et spil?
+
 And the 🥇 is:<br/>
 Vi skal udvikle World of Zuul og opfylde en række krav<br/>
 Kan vi modernisere World of Zuul og implementere kravene<br/>
