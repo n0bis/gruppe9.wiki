@@ -50,3 +50,6 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
     - Figur creation/oprettelse af figur(navn).
     - Snorlax
     - Pokeball
+
+## Mødereferat
+[Referat](https://github.com/n0bis/gruppe9/blob/master/minutes/Tirsdag2509.pdf)
