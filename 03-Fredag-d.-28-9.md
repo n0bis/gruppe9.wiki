@@ -45,10 +45,10 @@ Igangsættende problem:
 * Centralt: Det er svært at finde rundt på SDU. 
 * Åben problemformulering: Kan vi gøre det nemmere at finde rundt på SDU?
 * Problemformuleringen/løsning: Det kan vi gøre ved hjælp af et spil, hvor man skal rundt og løse opgaver på SDU.
-Viden om problemet: 
+<br/>Viden om problemet: 
 * Vi har meget viden om at finde rundt på SDU + at være "ny" på SDU. 
 * Vi har begrænset viden om spiludvikling/programmering.
 * Vi har erfaring med at spille en masse forskellige spil og har derfor ideer og forståelse for et godt spil.
 *  Vi har ikke viden om problemorienteret arbejde på der her skole.
-Motivation:
-Tidsplan:
+<br/>Motivation:
+<br/>Tidsplan:
