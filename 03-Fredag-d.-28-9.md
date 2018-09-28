@@ -31,7 +31,8 @@ Vi skal udvikle World of Zuul og opfylde en række krav
 Kan vi modernisere World of Zuul og implementere kravene
 Kan vi modernisere World of Zuul og implementere kravene vha. Java
 
-And the 🥇 is
+And the 🥇 is:
+
 Vi skal udvikle World of Zuul og opfylde en række krav
 Kan vi modernisere World of Zuul og implementere kravene
 Kan vi modernisere World of Zuul og implementere kravene vha. Java
