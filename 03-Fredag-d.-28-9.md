@@ -55,3 +55,6 @@ Viden om problemet:
 Motivation:<br/>
 
 Tidsplan:
+
+## Udkast til storyline
+https://docs.google.com/document/d/18yv7oU4LvQJ1PbvYXY5uiP6ReKLnCOZYxgmjVcSsw0I/edit?usp=sharing
