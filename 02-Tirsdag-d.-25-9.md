@@ -13,6 +13,9 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
 
 ![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/neednicehave.jpg?raw=true)
 
+## Forhindringer fra sidst
+Vi har udpeget en ansvars person for indkaldelse af møde + dagsorden
+
 ### Need to have:
     - Figur/karakter:
         ○ inventory
