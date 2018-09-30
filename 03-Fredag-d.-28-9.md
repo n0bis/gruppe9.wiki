@@ -60,3 +60,5 @@ Tidsplan: [Gantt kort](https://docs.google.com/spreadsheets/d/16qoBnceBaWTKZmi45
 
 ## Udkast til storyline
 https://docs.google.com/document/d/18yv7oU4LvQJ1PbvYXY5uiP6ReKLnCOZYxgmjVcSsw0I/edit?usp=sharing
+
+![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/nicereferat.png)
