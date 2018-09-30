@@ -53,6 +53,8 @@ Viden om problemet:
 *  Vi har ikke viden om problemorienteret arbejde på der her skole.<br/>
 
 Motivation:<br/>
+Da vi er startet på Software Engineering og vi er igang med at lære at programmere og problemorienteret projektarbejde, ser vi derfor udviklingen af World of Zuul, med en række krav som en spændene udfordring, hvor kun fantasien sætter grænser (også vores udviklings evner :))
+Vi som gruppe har som mål at få en god forståelse for programmering, men også hvad det vil sige at være med i processen op til udviklingen. Derudover ønsker vi i gruppen også at få noget socialt sammenspil.
 
 Tidsplan:
 
