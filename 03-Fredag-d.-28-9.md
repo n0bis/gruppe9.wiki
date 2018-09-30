@@ -4,7 +4,7 @@ Første gang hvor vi arbejder mellem skyen og jord, hvor vi har arbejdet med div
 
 | Hvem  | næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  | nye problemformuleringer, storyline, beskrivelse, værktøjer, metoder  |   |   
+| Fælles  | nye problemformuleringer, storyline, beskrivelse, værktøjer, metoder  | Slack kommunikation  |   
 | Mathias  |   |   |   
 | Mikkel  |   |   |   
 | Morten  | Samarbejdsaftale punktform  |   |   
