@@ -4,7 +4,7 @@ Vi har haft en rigtig produktiv dag. Vi har gennemgået vores samarbejds- og vej
 
 | Hvem  | Denne gang  | Næste gang  | Forhindringer  |
 |---|---|---|---|
-| Fælles  | Godkendt samarbejdsaftale og vejlederaftale. <br /> Planlagt spil funktioner. <br />Udkast til projektforslag og problemformulering.  | Input til projektforslag |   |
+| Fælles  | Godkendt samarbejdsaftale og vejlederaftale. <br /> Planlagt spil funktioner. <br />Udkast til projektforslag og problemformulering.  | Input til projektforslag | Outlook møde indkaldelse, fin skrive team kontrakt  |
 | Mathias  |   | Storyline udkast |   |
 | Mikkel  |   | Alternativ problemformulering  |   |
 | Morten  |   | Samarbejdsaftale punktform  |   |
