@@ -12,7 +12,7 @@ Første gang hvor vi arbejder mellem skyen og jord, hvor vi har arbejdet med div
 | Nida  |   |   |   
 
 ## Forhindringer fra sidst
-Vi har indgået en aftale med Jeppe om at vi sender en dagsorden om fredagen, hvor mødet står næste tirsdag, mødet bliver sendt som outlook meeting. Så har vi forlænget tiden for team kontrakten, som bare mangler få punkter fra vores fælles ambitionsniveau.
+Vi har indgået en aftale/kontrakt med Jeppe om at vi sender en dagsorden om fredagen, hvor mødet står næste tirsdag, mødet bliver sendt som outlook meeting. Så har vi forlænget tiden for team kontrakten, som bare mangler få punkter fra vores fælles ambitionsniveau.
 
 ## Spil beskrivelse
 Du er blevet optaget på SDU, Danmarks tredje største universitet. Du er blevet bedt om at skulle møde op i rum U1, men hvordan skal du finde derhen, når det eneste du kender til SDU er den berømte kobbertrappe. Du vil blive udfordret i hvordan du skal sno dig igennem gangene, finde alternative ruter, og hvordan man tilslutter til wifi’et, mm. Kan du klare mosten og nå fredags baren.
