@@ -56,7 +56,7 @@ Motivation:<br/>
 Da vi er startet på Software Engineering og vi er igang med at lære at programmere og problemorienteret projektarbejde, ser vi derfor udviklingen af World of Zuul, med en række krav som en spændene udfordring, hvor kun fantasien sætter grænser (også vores udviklings evner :))
 Vi som gruppe har som mål at få en god forståelse for programmering, men også hvad det vil sige at være med i processen op til udviklingen. Derudover ønsker vi i gruppen også at få noget socialt sammenspil.
 
-Tidsplan:
+Tidsplan: [Gantt kort](https://docs.google.com/spreadsheets/d/16qoBnceBaWTKZmi45QnlkY0xZM1XTWFtcQCpU0pDg7w/edit#gid=0)
 
 ## Udkast til storyline
 https://docs.google.com/document/d/18yv7oU4LvQJ1PbvYXY5uiP6ReKLnCOZYxgmjVcSsw0I/edit?usp=sharing
