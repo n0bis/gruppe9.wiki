@@ -11,3 +11,5 @@ Kort beskrivelse:
 |  Mads |   |   |
 | Nida  |   |   |
 
+## Forhindringer fra sidst
+
