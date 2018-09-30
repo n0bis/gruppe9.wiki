@@ -4,10 +4,10 @@ Første gang hvor vi arbejder mellem skyen og jord, hvor vi har arbejdet med div
 
 | Hvem  | næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |   |   |   
+| Fælles  | nye problemformuleringer, storyline, beskrivelse, værktøjer, metoder  |   |   
 | Mathias  |   |   |   
 | Mikkel  |   |   |   
-| Morten  |   |   |   
+| Morten  | Samarbejdsaftale punktform  |   |   
 |  Mads |   |   |   
 | Nida  |   |   |   
 
