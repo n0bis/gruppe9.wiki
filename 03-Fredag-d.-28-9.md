@@ -1,6 +1,6 @@
 # Dag
 
-Kort beskrivelse:
+Første gang hvor vi arbejder mellem skyen og jord, hvor vi har arbejdet med diverse opgaver. Vi uddeler opgaver som en der skriver et udkast og så kan vi andre komme med inputs til forandringer, det kan vi da vi har fået samme vision for spillet og har nogenlunde samme idé om det. 
 
 | Hvem  | næste gang  | Forhindringer  |
 |---|---|---|
