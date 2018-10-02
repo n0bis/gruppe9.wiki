@@ -1,6 +1,5 @@
 # Tirsdag
 
-Kort beskrivelse:
 I dag har været en produktiv tirsdag! Vi fik gennemgået vores dagsorden i et godt tempo, og fik udarbejdet et problemtræ til vores problemanalyse. Ved vejledersamtalen fik vi gennemgået vores problemformulering, vision m.m. og ud fra det, fik vi lavet to produkter på dagen, hhv. Projektgrundlaget og poster til postersession! Alt er godt i Gruppe 9!
 
 | Hvem  | Næste gang  | Forhindringer  |
