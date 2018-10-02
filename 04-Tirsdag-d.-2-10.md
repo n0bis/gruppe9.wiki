@@ -4,7 +4,7 @@ I dag har været en produktiv tirsdag! Vi fik gennemgået vores dagsorden i et g
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  | Gennemgå poster og projektgrundlag  | Slack kommunikation, ikke alle havde kommet med input til log  |
+| Fælles  | Gennemgå poster og projektgrundlag  | Slack kommunikation < br/>ikke alle havde kommet med input til log  |
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
