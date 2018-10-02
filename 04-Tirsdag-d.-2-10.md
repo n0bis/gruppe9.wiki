@@ -18,9 +18,7 @@ Kort beskrivelse:
 
 ## Projektgrundlag
 
-# &quot;SDU Maze&quot;
-
-# – et navigationsspil til studerende på SDU Odense
+# &quot;SDU Maze&quot; – et navigationsspil til studerende på SDU Odense
 
 Projektgrundlag
 
