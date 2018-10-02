@@ -9,7 +9,7 @@ Kort beskrivelse:
 | Mikkel  |   |   |
 | Morten  |   |   |
 |  Mads |   |   |
-| Nida  |   |   |
+| Nibas  |   |   |
 
 ## Forhindringer fra sidst
 
