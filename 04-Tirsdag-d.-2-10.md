@@ -4,7 +4,7 @@ Kort beskrivelse:
 
 | Hvem  | næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |   |   |
+| Fælles  | Gennemgå poster og projektgrundlag  | Slack kommunikation  |
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
@@ -12,6 +12,7 @@ Kort beskrivelse:
 | Nibas  |   |   |
 
 ## Forhindringer fra sidst
+Vi har snakket om hvordan vi skal bruge slack kommunikation og vi forventer at den vil blive bedre fremadrettet, da det er et nyt socialt media som at vi skal tilvænne os at tjekke.
 
 ![Hej venner](https://github.com/n0bis/gruppe9/blob/master/wiki-img/IMG_20181002_103908.jpg)
 ![Problemtræ](https://github.com/n0bis/gruppe9/blob/master/wiki-img/Problemtr%C3%A6%20(1).png)
