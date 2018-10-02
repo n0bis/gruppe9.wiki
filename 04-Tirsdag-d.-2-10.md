@@ -1,10 +1,11 @@
 # Tirsdag
 
 Kort beskrivelse:
+I dag har været en produktiv tirsdag! Vi fik gennemgået vores dagsorden i et godt tempo, og fik udarbejdet et problemtræ til vores problemanalyse. Ved vejledersamtalen fik vi gennemgået vores problemformulering, vision m.m. og ud fra det, fik vi lavet to produkter på dagen, hhv. Projektgrundlaget og poster til postersession! Alt er godt i Gruppe 9!
 
-| Hvem  | næste gang  | Forhindringer  |
+| Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  | Gennemgå poster og projektgrundlag  | Slack kommunikation  |
+| Fælles  | Gennemgå poster og projektgrundlag  | Slack kommunikation, ikke alle havde kommet med input til log  |
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
@@ -12,7 +13,7 @@ Kort beskrivelse:
 | Nibas  |   |   |
 
 ## Forhindringer fra sidst
-Vi har snakket om hvordan vi skal bruge slack kommunikation og vi forventer at den vil blive bedre fremadrettet, da det er et nyt socialt media som at vi skal tilvænne os at tjekke.
+Vi har snakket om hvordan vi skal bruge Slack kommunikation og vi forventer at den vil blive bedre fremadrettet, da det er et nyt socialt media som at vi skal tilvænne os at tjekke. Vi aftalte følgende: Alt ikke-arbejdsrelevant foregår på channel "#random", så der er mulighed for at mute ikke-arbejdsmæssige beskeder.
 
 ![Hej venner](https://github.com/n0bis/gruppe9/blob/master/wiki-img/IMG_20181002_103908.jpg)
 ![Problemtræ](https://github.com/n0bis/gruppe9/blob/master/wiki-img/Problemtr%C3%A6%20(1).png)
