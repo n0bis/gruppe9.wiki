@@ -17,6 +17,9 @@ Vi har snakket om hvordan vi skal bruge Slack kommunikation og vi forventer at d
 ![Hej venner](https://github.com/n0bis/gruppe9/blob/master/wiki-img/IMG_20181002_103908.jpg)
 ![Problemtræ](https://github.com/n0bis/gruppe9/blob/master/wiki-img/Problemtr%C3%A6%20(1).png)
 
+## Poster
+[Poster](https://github.com/n0bis/gruppe9/blob/master/top-secret%20docs/SDU%20Maze%20-%20poster.pptx)
+
 ## Projektgrundlag
 
 # &quot;SDU Maze&quot; – et navigationsspil til studerende på SDU Odense
