@@ -17,13 +17,3 @@ Det er et fortsat problem, at vi mangler input til vores logbog.Slack fungerer d
 ## Skift fra fugleperspektiv til first-person view
 Da vi fandt ud af, at vi ikke måtte bruge libraries til spiludviklingen, gik vi væk fra fuglepespektiv. Det skyldes at ting som at læse et kort, skabe collision og andre ting blev for omfattende til vores projekt.
 
-## Krav til 1. iteration
-* Flere rum/lokationer
-* Bevægelse mellem rummene
-* Genstande i rummene 
-* Flere kommandoer
-* Funktionalitet afhængig af problemformulering
-* Tekstbaseret brugergrænseflade (delforløb 1)
-* Grafisk brugergrænseflade (delforløb 2)
-* Lagdeling af klasser, samt 
-* Elementer efter eget valg
