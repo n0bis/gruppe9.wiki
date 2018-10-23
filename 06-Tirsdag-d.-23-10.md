@@ -4,7 +4,7 @@ Kort beskrivelse:
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |   | Manglende input til log |
+| Fælles  |   | Manglende input til log <br/>"Glemte" at indkalde Jeppe<br/>Manglende dagsorden |
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
