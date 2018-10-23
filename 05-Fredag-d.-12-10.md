@@ -4,7 +4,7 @@ Kort men hyggeligt gruppemøde om projektet, udformning og færdiggørelse af pr
 
 | Hvem  | næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  | Storyline alignment <br /> Template for rumbeskrivelse <br /> Funktion alignment <br /> Løsning på collision  |   |
+| Fælles  | Storyline alignment <br /> Template for rumbeskrivelse <br /> Funktion alignment <br /> Løsning på collision  | Ikke alle havde kommet med input til log |
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
@@ -12,4 +12,5 @@ Kort men hyggeligt gruppemøde om projektet, udformning og færdiggørelse af pr
 | Nida  |   |   |
 
 ## Forhindringer fra sidst
+Det er et fortsat problem, at vi mangler input til vores logbog.
 
