@@ -2,7 +2,7 @@
 
 Kort beskrivelse:
 
-| Hvem  | næste gang  | Forhindringer  |
+| Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
 | Fælles  |   |   |
 | Mathias  |   |   |
