@@ -12,5 +12,5 @@ Kort men hyggeligt gruppemøde om projektet, udformning og færdiggørelse af pr
 | Nida  |   |   |
 
 ## Forhindringer fra sidst
-Det er et fortsat problem, at vi mangler input til vores logbog.
+Det er et fortsat problem, at vi mangler input til vores logbog.Slack fungerer dog bedre, dog oplever vi stadig problemer med notifikationer (Mikkel har det). 
 
