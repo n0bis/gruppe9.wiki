@@ -24,7 +24,7 @@ Manglende input til log.
 
 Da vores initielle idé var GUI baseret blev det en udfordring for os, at lave en meningsfyld implementeret i en tekst-baseret iteration. Vi løste dog problemet ved at bruge minimere mængden af rum, benytte gangnavne og  beskrive rum nøjeagtigt.
 
-
+![](https://raw.githubusercontent.com/n0bis/gruppe9/master/wiki-img/MapInddeling.png?token=Ao-G1ry_2qDeiNmcT1AGeXs1ODUWnzOoks5b2FbGwA%3D%3D)
 
 ## Krav til 1. iteration
 * Flere rum/lokationer
