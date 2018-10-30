@@ -6,7 +6,7 @@ Da vi nåede alle opgaver fra sidst, genovervejede vi mængden af opgaver, og bl
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  | To do | GitHub er en udfordring for nogle af os |
+| Fælles  | To do (Kan først laves næste gang) | GitHub er en udfordring for nogle af os |
 | Mathias  | SMS timer + Read book |   |
 | Mikkel  | NPC + Boss |   |
 | Morten  | Show map |   |
