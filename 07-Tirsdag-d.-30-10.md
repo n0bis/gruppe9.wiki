@@ -15,3 +15,5 @@ Da vi nåede alle opgaver fra sidst, genovervejede vi mængden af opgaver, og bl
 
 ## Forhindringer fra sidst
 Vi mangler agenda samt at indkalde Jeppe som aftalt efter vejlederaftale.
+
+![](https://github.com/n0bis/gruppe9/blob/master/wiki-img/20181030_105123.jpg)
