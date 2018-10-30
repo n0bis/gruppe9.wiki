@@ -14,4 +14,4 @@ Da vi nåede alle opgaver fra sidst, genovervejede vi mængden af opgaver, og bl
 | Nida  | Blokerede rum + Studiekort creation |   |
 
 ## Forhindringer fra sidst
-Vi mangler aganda samt at indkalde Jeppe som aftalt efter vejlederaftale.
+Vi mangler agenda samt at indkalde Jeppe som aftalt efter vejlederaftale.
