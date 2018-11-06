@@ -3,6 +3,8 @@ Mega produktiv dag vi har fået merged en masse branches ind i Master og er ved 
 
 Vi har snakket med Jeppe omkring spørgeskemaet, og hvor vigtigt det var at have spørgeskemaet, dog kom vi frem til konklusionen at det var nemmere bare at tilføje alle rummene da det er ret simpelt at tilføje rum.
 
+Vi er begyndt at opstille formalia til rapport, da det er den vigtige del af projektet.
+
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
 | Fælles  | uddelegere rapport opgaver |   |
