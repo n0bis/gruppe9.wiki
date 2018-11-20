@@ -1,6 +1,6 @@
 # Tirsdag
 
-Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og fulgte vores planlagte agenda. Produktiv snak med vores vejleder!
+Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og fulgte vores planlagte agenda. Produktiv snak med vores vejleder! Vi fik delt opgaver ud, lavet en tidsplan og generelt organiseret arbejdsplanen bedre denne gang.
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
