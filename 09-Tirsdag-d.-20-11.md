@@ -9,7 +9,7 @@ Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og
 | Mikkel  |   |   |
 | Morten  | Show map </br> Locked rooms   |   |
 |  Mads | SMS timer </br> Cast spell  |   |
-| Nida  | Show inventory </br> Pick up item  |   |
+| Nida  | Show inventory <br/> Pick up item  |   |
 
 ## Forhindringer fra sidst
 Indkaldelse til vejledermøde fra en forhindring, men det blev forbedret til denne gang.
