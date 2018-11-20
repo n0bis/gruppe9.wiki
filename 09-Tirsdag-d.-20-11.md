@@ -11,6 +11,20 @@ Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og
 |  Mads | SMS timer <br/> Cast spell  |   |
 | Nida  | Show inventory <br/> Pick up item  |   |
 
+## Beslutninger
+* Fixed dimensions
+* Bottom-control-bar
+* Minimale krav til NPC'er/items-billeder
+
+## Overcommits
+* SDU Maps crash
+* Talks to speech recorded
+* Easter eggs talks
+* Player items (Funny hats, anderledes talks/story)
+* Alkohol/kaffe ændrer view
+* Evt. lyd
+* Kø --> Alternativ rute
+
 ## Forhindringer fra sidst
 Indkaldelse til vejledermøde fra en forhindring, men det blev forbedret til denne gang.
 
