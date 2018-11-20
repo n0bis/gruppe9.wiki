@@ -8,7 +8,7 @@ Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og
 | Mathias  | Quest log + show <br/> Boss |   |
 | Mikkel  | NPC <br/> NPC Quiz |   |
 | Morten  | Show map <br/> Locked rooms   |   |
-|  Mads | SMS timer <br/> Cast spell  |   |
+|  Mads | SMS timer <br/> Cast spell <br/> Ryk repo |   |
 | Nida  | Show inventory <br/> Pick up item  |   |
 
 ## Beslutninger
