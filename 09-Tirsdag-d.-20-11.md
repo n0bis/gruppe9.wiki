@@ -5,10 +5,10 @@ Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
 | Fælles  |   |   |
-| Mathias  |   |   |
-| Mikkel  |   |   |
-| Morten  | Show map </br> Locked rooms   |   |
-|  Mads | SMS timer </br> Cast spell  |   |
+| Mathias  | Quest log + show |   |
+| Mikkel  | NPC <br/> NPC Quiz |   |
+| Morten  | Show map <br/> Locked rooms   |   |
+|  Mads | SMS timer <br/> Cast spell  |   |
 | Nida  | Show inventory <br/> Pick up item  |   |
 
 ## Forhindringer fra sidst
