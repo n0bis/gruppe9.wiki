@@ -4,8 +4,8 @@ Fornuftig dag med fin effektivitet. Vi var væsentlig mere forberedte ellers, og
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |   |   |
-| Mathias  | Quest log + show |   |
+| Fælles  | Finde datoer til billedtagning næste uge |   |
+| Mathias  | Quest log + show <br/> Boss |   |
 | Mikkel  | NPC <br/> NPC Quiz |   |
 | Morten  | Show map <br/> Locked rooms   |   |
 |  Mads | SMS timer <br/> Cast spell  |   |
