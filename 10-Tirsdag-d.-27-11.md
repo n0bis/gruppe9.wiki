@@ -1,6 +1,6 @@
 # Tirsdag
 
-Kort beskrivelse: Fornuftig dag, hvor gruppen var effektiv. Der blev merget kode og rettet hvor der opstod konflikter i koden. Produktiv møde med vejleder hvor feature i spillet blev gennemgået. Vi fik uddelt opgaver til næste gang. Så fik vi taget billeder af hele uni til spillet og regner med at have spillet kørende med billeder til næste tirsdag!
+Kort beskrivelse: Fornuftig dag, hvor gruppen var effektiv. Der blev meget kode og rettet hvor der opstod konflikter i koden. Produktiv møde med vejleder hvor feature i spillet blev gennemgået. Vi fik uddelt opgaver til næste gang. Så fik vi taget billeder af hele uni til spillet og regner med at have spillet kørende med billeder til næste tirsdag!
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
