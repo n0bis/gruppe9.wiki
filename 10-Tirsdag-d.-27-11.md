@@ -9,7 +9,7 @@ Kort beskrivelse:
 | Mikkel  |   |   |
 | Morten  |   |   |
 |  Mads |   |   |
-| Nida  |   |   |
+| Nida  | Bottom bar - andet layout Kaffe/alkohol effekt - lille  |   |
 
 ## Forhindringer fra sidst
 
