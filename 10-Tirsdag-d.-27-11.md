@@ -1,4 +1,4 @@
-# Dag
+# Tirsdag
 
 Kort beskrivelse:
 
