@@ -6,8 +6,7 @@ Kort beskrivelse:
 |---|---|---|
 | Fælles  |   |   |
 | Mathias  |   |   |
-| Mikkel  |  Character creator, med hat - Valg af npc’er - folder struktur - images/halloween - images/harry-potter ændre dialog
-inject images fra valgt hat i char creation |   |
+| Mikkel  |  Character creator, med hat - Valg af npc’er - folder struktur - images/halloween - images/harry-potter ændre dialog - inject images fra valgt hat i char creation |   |
 | Morten  | Rumindeling  |   |
 |  Mads |  Ændre dialog-bokse til inject på main og samme mobil - lille-mellem se hvor man er på kortet - besværlig mellem Easter eggs talks - mellem |   |
 | Nida  | - Bottom bar - andet layout Kaffe/alkohol effekt - lille  |   |
