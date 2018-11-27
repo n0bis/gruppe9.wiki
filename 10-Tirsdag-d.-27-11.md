@@ -8,9 +8,8 @@ Kort beskrivelse:
 | Mathias  |   |   |
 | Mikkel  |   |   |
 | Morten  |   |   |
-|  Mads |   |   |
-| Nida  | - Bottom bar
-- andet layout Kaffe/alkohol effekt - lille  |   |
+|  Mads |  ændre dialog-bokse til inject på main og samme mobil - lille-mellem se hvor man er på kortet - besværlig mellem Easter eggs talks - mellem |   |
+| Nida  | - Bottom bar - andet layout Kaffe/alkohol effekt - lille  |   |
 
 ## Forhindringer fra sidst
 
