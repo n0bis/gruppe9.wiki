@@ -1,6 +1,6 @@
 # Tirsdag
 
-Kort beskrivelse: Gruppen var samlet omkring kl 0900. Vi gennemgik koden fra 0900-1115. I det tidsrum fik vi snakket om problemer med hvad man skulle lave til denne gang, og fik merget det meste af koden som var blevet lavet til denne gang. I vejleder mødet gennemgik de feature som var lavet til denne gang. Vi snakkede så om hvad vi skulle lave til næste gang, og vejlederen virkede tilfreds og så frem til hvad spillet er i næste uge, da vi planlægger og have billedet af hele uni klar til det mødet.
+Kort beskrivelse: Fornuftig dag, hvor gruppen var effektiv. Der blev merget kode og rettet hvor der opstod konflikter i koden. Produktiv møde med vejleder hvor feature i spillet blev gennemgået. Vi fik uddelt opgaver til næste gang. Så fik vi taget billeder af hele uni til spillet og regner med at have spillet kørende med billeder til næste tirsdag!
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
