@@ -9,7 +9,7 @@ Produktiv dag der har givet os en masse overblik over vores projekt so far. Vi h
 | Mikkel  | Menubar GUI <br> Implementering af hat-selector |   |
 | Morten  | Rapport udkast <br> Spørgeskema eller undersøgelse |   |
 |  Mads | Merge |   |
-| Nida  |   |   |
+| Nida  | Tjek rum og inddeling |   |
 
 ## Forhindringer fra sidst
 Vi fik ikke sendt en mødeindkaldelse til Jeppe
