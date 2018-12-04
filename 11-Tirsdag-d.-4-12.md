@@ -8,7 +8,7 @@ Produktiv dag der har givet os en masse overblik over vores projekt so far. Vi h
 | Mathias  | Boss <br> Billeder|   |
 | Mikkel  | Menubar GUI <br> Implementering af hat-selector |   |
 | Morten  | Rapport udkast <br> Spørgeskema eller undersøgelse |   |
-|  Mads | Merge |   |
+|  Mads | Merge <br> Easter eggs <br> Help us, pls. |   |
 | Nida  | Tjek rum og inddeling |   |
 
 ## Forhindringer fra sidst
