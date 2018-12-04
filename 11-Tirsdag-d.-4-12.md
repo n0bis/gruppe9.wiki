@@ -5,9 +5,9 @@ Produktiv dag der har givet os en masse overblik over vores projekt so far. Vi h
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
 | Fælles  | Storyline |   |
-| Mathias  | Boss |   |
+| Mathias  | Boss <br> Billeder|   |
 | Mikkel  | Menubar GUI <br> Implementering af hat-selector |   |
-| Morten  |   |   |
+| Morten  | Rapport udkast <br> Spørgeskema eller undersøgelse |   |
 |  Mads | Merge |   |
 | Nida  |   |   |
 
