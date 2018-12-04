@@ -6,10 +6,11 @@ Produktiv dag der har givet os en masse overblik over vores projekt so far. Vi h
 |---|---|---|
 | Fælles  | Storyline |   |
 | Mathias  | Boss |   |
-| Mikkel  | Menubar GUI |   |
+| Mikkel  | Menubar GUI </br> Implementering af hat-selector |   |
 | Morten  |   |   |
 |  Mads | Merge |   |
 | Nida  |   |   |
 
 ## Forhindringer fra sidst
+Vi fik ikke sendt en mødeindkaldelse til Jeppe
 
