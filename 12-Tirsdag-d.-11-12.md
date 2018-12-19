@@ -12,3 +12,6 @@ I dag har været en meget produktiv dag for os alle, hvor vi blev på skolen ind
 
 ## Forhindringer fra sidst
 Vi fik ikke sendt en mødeindkaldelse til Jeppe
+
+## Storyline draft
+![Storyline draft](https://github.com/n0bis/gruppe9/blob/master/wiki-img/20181211_170923.jpg)
