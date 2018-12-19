@@ -12,4 +12,5 @@ I dag vi fik knoklet igennem, med at teste spillet og lave rettelser før afleve
 |  Mads |   |   |
 | Nida  |   |   |
 
-## Forhindringer fra sidst
+## Forhindringer denne gang
+Hvis vi skulle gøre processen om igen, ville vi fokusere mere på at have en god storyline.
