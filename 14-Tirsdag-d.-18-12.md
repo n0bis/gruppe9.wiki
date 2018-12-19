@@ -1,6 +1,6 @@
 # Tirsdag
 
-
+Align rapport og til sidst fælles diskussion.
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
