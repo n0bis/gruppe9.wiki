@@ -25,3 +25,5 @@ Velkommen til gruppe9's logbog 😃
 [Tirsdag d. 11/12](https://github.com/n0bis/gruppe9/wiki/12-Tirsdag-d.-11-12)
 
 [Fredag d. 14/12](https://github.com/n0bis/gruppe9/wiki/13-Fredag-d.-14-12)
+
+[Tirsdag d. 18/12](https://github.com/n0bis/gruppe9/wiki/14-Tirsdag-d.-18-12)
